@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Django Books Detail</title>
+</head>
+
+<body>
+
+<div id="container">
+
+    <h1>{{ object.title }}</h1>
+
+    <ul>
+        <li>저자: {{ object.authors }}</li>
+        <li>출판일: {{ object.publication_date }}</li>
+    </ul>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Django Books List</title>
+</head>
+
+<body>
+
+<div id="container">
+
+    <h1>Books List</h1>
+
+    <ul>
+        {% for books in object_list %}
+            <li><a href="{% url 'detail' books.id %}">{{ books.title }} - {{ books.authors }}</a></li>
+        {% endfor %}
+    </ul>
+
+</div>
+
+</body>
+</html>
