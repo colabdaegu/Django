@@ -1,2 +1,2 @@
 # Django
-Django 학습
+Django 실습
